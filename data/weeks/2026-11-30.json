@@ -1,0 +1,56 @@
+{
+  "week_of": "2026-11-30",
+  "teaser": "Friday, December 4 is the big night: a Matt Wilson Band holiday show at Spicewood Vineyards, a Grateful Dead tribute at Poodie's, and holiday lights and markets just down 71.",
+  "lead": {
+    "tag": "This Friday · Dec 4",
+    "headline": "Spicewood's big holiday Friday: Matt Wilson Band, a Dead tribute at Poodie's and a makers market",
+    "paragraphs": [
+      "If you only go out once this week, make it Friday, December 4. Spicewood Live brings the Matt Wilson Band to the Spicewood Vineyards Event Center on County Road 409 for its holiday party show. Doors open at 6 PM, the music starts at 7, and general admission is $60.",
+      "Prefer a looser night? Up the hill, Poodie's Hilltop Roadhouse hosts Mostly Dead, a Grateful Dead tribute band, at 8 PM. Tickets run about $15 for general admission and $25 for reserved seats, and parking is limited, so plan to arrive early.",
+      "Earlier in the day, the Spicewood Holiday Market opens at Mic Drop Creative on Hwy 71 and runs again Saturday, a good chance to pick up handmade and locally grown gifts before the evening plans start."
+    ],
+    "sources": [
+      {"name": "Spicewood Arts (Spicewood Live)", "url": "https://spicewoodarts.org/our-events/spicewood-live/"},
+      {"name": "DailyTrib event listing", "url": "https://www.dailytrib.com/event/matt-wilson-band-brings-the-holiday-party-to-spicewood/"},
+      {"name": "Nightout (Mostly Dead at Poodie's)", "url": "https://nightout.com/events/t/poodies-mostly-dead-120426/tickets"},
+      {"name": "AllEvents (Spicewood Holiday Market)", "url": "https://allevents.in/spicewood/spicewood-holiday-market/200031044069712"}
+    ]
+  },
+  "news": [
+    {
+      "label": "Holiday · Lakeway · Dec 4",
+      "headline": "Lakeway switches on its Trail of Lights Friday",
+      "body": "Lakeway's free Lights On! celebration runs 6:30 to 9 PM on December 4 in the City Hall parking lot on Lohmans Crossing. The self-guided Trail of Lights then stays lit nightly from 6 PM to midnight through January 1, an easy evening drive from Spicewood.",
+      "sources": [
+        {"name": "Community Impact", "url": "https://communityimpact.com/lake-travis-westlake/business/check-out-11-holiday-events-in-lake-travis-westlake/"}
+      ]
+    },
+    {
+      "label": "Shopping · Bee Cave · Dec 4",
+      "headline": "Bee Cave Holiday Market pops up at the Galleria on weekends through Dec 19",
+      "body": "A free-admission holiday pop-up market sets up at the Hill Country Galleria in Bee Cave starting December 4. It runs Fridays from 4 to 9 PM and Saturdays from 11 AM to 7 PM through December 19, and Santa is visiting the Galleria through Christmas Eve.",
+      "sources": [
+        {"name": "Community Impact", "url": "https://communityimpact.com/lake-travis-westlake/business/check-out-11-holiday-events-in-lake-travis-westlake/"}
+      ]
+    },
+    {
+      "label": "Outdoors · Pace Bend · Dec 13",
+      "headline": "Holiday 5K and 10K comes to Pace Bend Park",
+      "body": "The ATX Holiday Victory Lap puts runners on a certified 1.64-mile paved loop at Pace Bend Park on Sunday, December 13, with 5K and 10K options plus a medal for finishers. If you visit the park, note that Travis County currently takes cash only for entry fees.",
+      "sources": [
+        {"name": "Active.com", "url": "https://www.active.com/spicewood-tx/running/distance-running-races/atx-holiday-victory-lap-10k-5k-2026"},
+        {"name": "Travis County Parks", "url": "https://parks.traviscountytx.gov/parks/pace-bend"}
+      ]
+    }
+  ],
+  "events": [
+    {"date": "2026-12-04", "title": "Spicewood Holiday Market (also Dec 5)", "venue": "Mic Drop Creative, 22214 Hwy 71", "time": "9 AM–6 PM", "url": "https://allevents.in/spicewood/spicewood-holiday-market/200031044069712"},
+    {"date": "2026-12-04", "title": "Lakeway Lights On!", "venue": "Lakeway City Hall, 1102 Lohmans Crossing", "time": "6:30–9 PM", "url": "https://communityimpact.com/lake-travis-westlake/business/check-out-11-holiday-events-in-lake-travis-westlake/"},
+    {"date": "2026-12-04", "title": "Spicewood Live: Matt Wilson Band Holiday Party", "venue": "Spicewood Vineyards Event Center, 1419 CR 409", "time": "7 PM (doors 6)", "url": "https://spicewoodarts.org/our-events/spicewood-live/"},
+    {"date": "2026-12-04", "title": "Mostly Dead (Grateful Dead tribute)", "venue": "Poodies Hilltop Roadhouse", "time": "8 PM", "url": "https://nightout.com/events/t/poodies-mostly-dead-120426/tickets"},
+    {"date": "2026-12-13", "title": "ATX Holiday Victory Lap 5K & 10K", "venue": "Pace Bend Park", "time": "", "url": "https://www.active.com/spicewood-tx/running/distance-running-races/atx-holiday-victory-lap-10k-5k-2026"},
+    {"date": "2026-12-18", "title": "Gary P. Nunn", "venue": "Poodies Hilltop Roadhouse", "time": "8 PM", "url": "https://nightout.com/events/t/poodies-gary-p-nunn-121826/tickets"},
+    {"date": "2026-12-19", "title": "Christmas Bazaar Sip N Shop", "venue": "Iron Wolf Ranch & Distillery", "time": "12–6 PM", "url": "https://allevents.in/spicewood/christmas-bazaar-sip-n-shop-tickets/200030998202043"},
+    {"date": "2026-12-31", "title": "New Year's Eve with Gypsy ATX (Fleetwood Mac tribute)", "venue": "Poodies Hilltop Roadhouse", "time": "9 PM", "url": "https://nightout.com/events/t/poodies-hilltop-gypsy-atx-ball-123126/tickets"}
+  ]
+}
