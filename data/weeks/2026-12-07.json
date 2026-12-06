@@ -1,0 +1,120 @@
+{
+  "week_of": "2026-12-07",
+  "teaser": "A hometown Christmas band concert Saturday at Spicewood Baptist Church, a sip-and-shop at Iron Wolf Ranch on the 19th, and new spots coming to Lakeway and Bee Cave.",
+  "lead": {
+    "tag": "This Saturday · Dec 12",
+    "headline": "Spicewood's holiday stretch: a community band Christmas concert, then a sip-and-shop at Iron Wolf Ranch",
+    "paragraphs": [
+      "The Hill Country Community Band brings its Christmas program to Spicewood Baptist Church on Saturday, December 12, at 4 PM, with refreshments after the music. It is a low-key, close-to-home way to kick off the season without driving into Austin.",
+      "The following Saturday, December 19, Iron Wolf Ranch and Distillery hosts its Christmas Bazaar Sip N Shop from noon to 6 PM, with free entry, local vendors for last-minute gifts, and a solo acoustic set from Dean Seltzer around 2 PM.",
+      "Need more holiday shopping in between? The free Bee Cave Holiday Market at the Hill Country Galleria wraps up its run on Friday evenings and Saturdays through December 19."
+    ],
+    "sources": [
+      {
+        "name": "AllEvents (Spicewood music listings)",
+        "url": "https://allevents.in/spicewood/music"
+      },
+      {
+        "name": "Community Impact",
+        "url": "https://communityimpact.com/lake-travis-westlake/business/check-out-11-holiday-events-in-lake-travis-westlake/"
+      }
+    ]
+  },
+  "news": [
+    {
+      "label": "Dining · Lakeway · December",
+      "headline": "Reload Drink Bar is set to open in Lakeway this month",
+      "body": "A new drink bar called Reload is slated to open in December at 2300 Lohmans Spur in Lakeway, in the same center as the recently opened Fit 4 Birdies golf studio.",
+      "sources": [
+        {
+          "name": "Community Impact",
+          "url": "https://communityimpact.com/lake-travis-westlake/business/new-apartments-and-gyms-check-out-15-business-updates-from-the-lake-travis-westlake-area/"
+        },
+        {
+          "name": "Community Impact (Fit 4 Birdies)",
+          "url": "https://communityimpact.com/lake-travis-westlake/business/check-out-14-business-updates-from-the-lake-travis-westlake-area/"
+        }
+      ]
+    },
+    {
+      "label": "Dining · Bee Cave · 2027",
+      "headline": "Chipotle and CAVA plan side-by-side Bee Cave locations",
+      "body": "Both chains are planning restaurants at 13714 East Ladera Blvd. in Bee Cave, with openings targeted for May or June 2027. The developer's special use permit was extended this fall so construction can get underway.",
+      "sources": [
+        {
+          "name": "Community Impact",
+          "url": "https://communityimpact.com/lake-travis-westlake/business/check-out-14-business-updates-from-the-lake-travis-westlake-area/"
+        }
+      ]
+    },
+    {
+      "label": "Holiday · Lakeway · through Jan 1",
+      "headline": "Lakeway's Trail of Lights glows nightly, with a Polar Bear Plunge to close the year",
+      "body": "The free, self-guided Trail of Lights at Lakeway City Hall stays lit from 6 PM to midnight every night through January 1. Brave souls can then ring out 2026 at Lakeway's free Polar Bear Plunge on the morning of December 31.",
+      "sources": [
+        {
+          "name": "Community Impact",
+          "url": "https://communityimpact.com/lake-travis-westlake/business/check-out-11-holiday-events-in-lake-travis-westlake/"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-08",
+      "title": "Pedernales Farmers Market (weekly)",
+      "venue": "23526 Hwy 71, Spicewood",
+      "time": "",
+      "url": "https://allevents.in/spicewood/texas"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Christmas Hill Country Community Band Concert",
+      "venue": "Spicewood Baptist Church",
+      "time": "4 PM",
+      "url": "https://allevents.in/spicewood/music"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Bee Cave Holiday Market (also Dec 18–19)",
+      "venue": "Hill Country Galleria, Bee Cave",
+      "time": "11 AM–7 PM",
+      "url": "https://communityimpact.com/lake-travis-westlake/business/check-out-11-holiday-events-in-lake-travis-westlake/"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "ATX Holiday Victory Lap 5K & 10K",
+      "venue": "Pace Bend Park",
+      "time": "",
+      "url": "https://www.active.com/spicewood-tx/running/distance-running-races/atx-holiday-victory-lap-10k-5k-2026"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Gary P. Nunn",
+      "venue": "Poodies Hilltop Roadhouse",
+      "time": "8 PM",
+      "url": "https://nightout.com/events/t/poodies-gary-p-nunn-121826/tickets"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Christmas Bazaar Sip N Shop with Dean Seltzer",
+      "venue": "Iron Wolf Ranch & Distillery",
+      "time": "12–6 PM",
+      "url": "https://allevents.in/spicewood/music"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Lakeway Polar Bear Plunge",
+      "venue": "Lakeway",
+      "time": "9–10 AM",
+      "url": "https://communityimpact.com/lake-travis-westlake/business/check-out-11-holiday-events-in-lake-travis-westlake/"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "New Year's Eve with Gypsy ATX (Fleetwood Mac tribute)",
+      "venue": "Poodies Hilltop Roadhouse",
+      "time": "9 PM",
+      "url": "https://nightout.com/events/t/poodies-hilltop-gypsy-atx-ball-123126/tickets"
+    }
+  ]
+}
