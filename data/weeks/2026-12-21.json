@@ -1,0 +1,116 @@
+{
+  "week_of": "2026-12-21",
+  "teaser": "Ring in 2027 close to home: a Fleetwood Mac tribute ball at Poodie's, Dale Watson in Bee Cave, Lakeway's Polar Bear Plunge and a New Year's Day trail run at Arkansas Bend.",
+  "lead": {
+    "tag": "New Year's Eve · Dec 31",
+    "headline": "Skip the drive to Austin: New Year's Eve and New Year's Day on the west side of the lake",
+    "paragraphs": [
+      "Poodie's Hilltop Roadhouse on Hwy 71 hosts its Gypsy Ball on Thursday, December 31, with a Stevie Nicks and Fleetwood Mac tribute starting at 9 PM. General admission runs about $25, with reserved seats around $40.",
+      "Prefer classic honky-tonk? Dale Watson and His Lone Stars play New Year's Eve at That's My Jam in Bee Cave, also at 9 PM. Earlier that morning, Lakeway's free Polar Bear Plunge at the Lakeway Swim Center runs from 9 to 10 AM for anyone who wants to start the new year with a splash.",
+      "On New Year's Day, the Lake Travis New Year's Trail Challenge sends runners over courses from 5K up to ultra distances at Arkansas Bend Park. And through January 1, Lakeway's free Trail of Lights stays on nightly from 6 PM to midnight if you want one more holiday stroll."
+    ],
+    "sources": [
+      {
+        "name": "Community Impact",
+        "url": "https://communityimpact.com/lake-travis-westlake/business/see-17-events-planned-for-lake-travis-westlake-area/"
+      },
+      {
+        "name": "RunGuides",
+        "url": "https://www.runguides.com/event/28953/lake-travis-new-years-trail-challenge"
+      }
+    ]
+  },
+  "news": [
+    {
+      "label": "Business · Lakeway & Bee Cave · December",
+      "headline": "A pet boutique and a jewelry shop open in Lakeway, and a Bee Cave preschool plans a January celebration",
+      "body": "BUE FRAW Pet Boutique opened December 7 and Luxe Carats jewelry opened December 15, both on RR 620 S. in Lakeway. The Learning Experience at 15054 Hwy 71 in Bee Cave, open since August, hosts a grand opening event January 9 from 11 AM to 1 PM.",
+      "sources": [
+        {
+          "name": "Community Impact",
+          "url": "https://communityimpact.com/lake-travis-westlake/business/jewelry-spas-and-haircuts-14-business-updates-from-the-lake-travis-westlake-area/"
+        }
+      ]
+    },
+    {
+      "label": "Roads · Hwy 71 & RM 620",
+      "headline": "Funding lined up for Hwy 71 fixes at Hamilton Pool Road, while Mansfield Dam lane closures continue",
+      "body": "Bee Cave and TxDOT agreed this fall to share the cost of improving the Hwy 71, Hamilton Pool Road and Bee Cave Parkway intersection, with timing still to be set. Bridge maintenance on RM 620 at Mansfield Dam is expected to bring lane closures through mid-2027, so plan extra time on that route.",
+      "sources": [
+        {
+          "name": "Community Impact",
+          "url": "https://communityimpact.com/lake-travis-westlake/transportation/check-out-6-transportation-updates-from-the-lake-travis-westlake-area/"
+        }
+      ]
+    },
+    {
+      "label": "Small business · Bee Cave · Dec 8",
+      "headline": "Bee Cave expands grants for local shops and looks at room for makers",
+      "body": "Bee Cave approved another $30,000 for its Small Business Retention Program, which has already funded grants for 10 applicants. City staff also floated code changes that would make room for uses like artisan workshops and small-batch production.",
+      "sources": [
+        {
+          "name": "Community Impact",
+          "url": "https://communityimpact.com/lake-travis-westlake/government/check-out-three-updates-from-bee-cave-s-dec-8-council-meeting/"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-22",
+      "title": "Pedernales Farmers Market (weekly)",
+      "venue": "23526 Hwy 71, Spicewood",
+      "time": "",
+      "url": "https://allevents.in/spicewood/pedernales-farmers-market/4700031096409602"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Lakeway Polar Bear Plunge",
+      "venue": "Lakeway Swim Center",
+      "time": "9–10 AM",
+      "url": "https://communityimpact.com/lake-travis-westlake/business/see-17-events-planned-for-lake-travis-westlake-area/"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "New Year's Eve Gypsy Ball (Fleetwood Mac tribute)",
+      "venue": "Poodie's Hilltop Roadhouse",
+      "time": "9 PM",
+      "url": "https://communityimpact.com/lake-travis-westlake/business/see-17-events-planned-for-lake-travis-westlake-area/"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "New Year's Eve with Dale Watson and His Lone Stars",
+      "venue": "That's My Jam, Bee Cave",
+      "time": "9 PM",
+      "url": "https://communityimpact.com/lake-travis-westlake/business/see-17-events-planned-for-lake-travis-westlake-area/"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Lake Travis New Year's Trail Challenge",
+      "venue": "Arkansas Bend Park",
+      "time": "",
+      "url": "https://www.runguides.com/event/28953/lake-travis-new-years-trail-challenge"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "Big Band Bash",
+      "venue": "Lakeway Activity Center",
+      "time": "7–9 PM",
+      "url": "https://www.golaketravis.com/events/"
+    },
+    {
+      "date": "2027-01-14",
+      "title": "Brown Bag Lunch Concert: Whiskey & Wine",
+      "venue": "Lakeway Activity Center",
+      "time": "12–1 PM",
+      "url": "https://www.golaketravis.com/events/"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "Johnny Nicholas",
+      "venue": "Poodie's Hilltop Roadhouse",
+      "time": "8 PM",
+      "url": "https://www.golaketravis.com/events/"
+    }
+  ]
+}
